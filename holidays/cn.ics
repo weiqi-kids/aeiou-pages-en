@@ -4,7 +4,7 @@ PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:China
 X-WR-CALDESC:Public holidays in China give 33 days off in 2026. Public holi
- days in China give 13 days off in 2027. Public holidays in China give 12 d
+ days in China give 29 days off in 2027. Public holidays in China give 12 d
  ays off in 2028.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
@@ -15,8 +15,9 @@ DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260104
 SUMMARY:New Year's Day
 DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
- .gov.cn/gongbao/2024/issue_11726/202411/content_6989774.html https://www.g
- ov.cn/gongbao/2025/issue_12406/202511/content_7048922.html
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html
 URL:https://en.aeiou.now/holidays/cn/2026/
 END:VEVENT
 BEGIN:VEVENT
@@ -26,10 +27,11 @@ DTSTART;VALUE=DATE:20260215
 DTEND;VALUE=DATE:20260224
 SUMMARY:Chinese New Year
 DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
- .gov.cn/gongbao/2024/issue_11726/202411/content_6989774.html https://www.g
- ov.cn/gongbao/2025/issue_12406/202511/content_7048922.html https://www.hko
- .gov.hk/tc/gts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/
- gts/time/calendar/pdf/files/2028.pdf
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html https://www.hko.gov.hk/tc/g
+ ts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/gts/time/cal
+ endar/pdf/files/2028.pdf
 URL:https://en.aeiou.now/holidays/cn/2026/
 END:VEVENT
 BEGIN:VEVENT
@@ -39,10 +41,11 @@ DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260407
 SUMMARY:Qingming Festival
 DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
- .gov.cn/gongbao/2024/issue_11726/202411/content_6989774.html https://www.g
- ov.cn/gongbao/2025/issue_12406/202511/content_7048922.html https://www.hko
- .gov.hk/tc/gts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/
- gts/time/calendar/pdf/files/2028.pdf
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html https://www.hko.gov.hk/tc/g
+ ts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/gts/time/cal
+ endar/pdf/files/2028.pdf
 URL:https://en.aeiou.now/holidays/cn/2026/
 END:VEVENT
 BEGIN:VEVENT
@@ -52,8 +55,9 @@ DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260506
 SUMMARY:Labour Day
 DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
- .gov.cn/gongbao/2024/issue_11726/202411/content_6989774.html https://www.g
- ov.cn/gongbao/2025/issue_12406/202511/content_7048922.html
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html
 URL:https://en.aeiou.now/holidays/cn/2026/
 END:VEVENT
 BEGIN:VEVENT
@@ -63,10 +67,11 @@ DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260622
 SUMMARY:Dragon Boat Festival
 DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
- .gov.cn/gongbao/2024/issue_11726/202411/content_6989774.html https://www.g
- ov.cn/gongbao/2025/issue_12406/202511/content_7048922.html https://www.hko
- .gov.hk/tc/gts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/
- gts/time/calendar/pdf/files/2028.pdf
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html https://www.hko.gov.hk/tc/g
+ ts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/gts/time/cal
+ endar/pdf/files/2028.pdf
 URL:https://en.aeiou.now/holidays/cn/2026/
 END:VEVENT
 BEGIN:VEVENT
@@ -76,10 +81,11 @@ DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260928
 SUMMARY:Mid-Autumn Festival
 DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
- .gov.cn/gongbao/2024/issue_11726/202411/content_6989774.html https://www.g
- ov.cn/gongbao/2025/issue_12406/202511/content_7048922.html https://www.hko
- .gov.hk/tc/gts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/
- gts/time/calendar/pdf/files/2028.pdf
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html https://www.hko.gov.hk/tc/g
+ ts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/gts/time/cal
+ endar/pdf/files/2028.pdf
 URL:https://en.aeiou.now/holidays/cn/2026/
 END:VEVENT
 BEGIN:VEVENT
@@ -89,8 +95,101 @@ DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261008
 SUMMARY:National Day
 DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
- .gov.cn/gongbao/2024/issue_11726/202411/content_6989774.html https://www.g
- ov.cn/gongbao/2025/issue_12406/202511/content_7048922.html
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html
 URL:https://en.aeiou.now/holidays/cn/2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-cn-2027-yuandan@aeiou.now
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:New Year's Day
+DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html
+URL:https://en.aeiou.now/holidays/cn/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-cn-2027-chunjie@aeiou.now
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270214
+SUMMARY:Chinese New Year
+DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html https://www.hko.gov.hk/tc/g
+ ts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/gts/time/cal
+ endar/pdf/files/2028.pdf
+URL:https://en.aeiou.now/holidays/cn/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-cn-2027-qingmingjie@aeiou.now
+DTSTAMP:20270403T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270406
+SUMMARY:Qingming Festival
+DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html https://www.hko.gov.hk/tc/g
+ ts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/gts/time/cal
+ endar/pdf/files/2028.pdf
+URL:https://en.aeiou.now/holidays/cn/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-cn-2027-laodongjie@aeiou.now
+DTSTAMP:20270501T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:Labour Day
+DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html
+URL:https://en.aeiou.now/holidays/cn/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-cn-2027-duanwujie@aeiou.now
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Dragon Boat Festival
+DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html https://www.hko.gov.hk/tc/g
+ ts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/gts/time/cal
+ endar/pdf/files/2028.pdf
+URL:https://en.aeiou.now/holidays/cn/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-cn-2027-zhongqiujie@aeiou.now
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Mid-Autumn Festival
+DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html https://www.hko.gov.hk/tc/g
+ ts/time/calendar/pdf/files/2027.pdf https://www.hko.gov.hk/tc/gts/time/cal
+ endar/pdf/files/2028.pdf
+URL:https://en.aeiou.now/holidays/cn/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-cn-2027-guoqingjie@aeiou.now
+DTSTAMP:20271001T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271008
+SUMMARY:National Day
+DESCRIPTION:Status: statutory\nDate status: confirmed\nSources: https://www
+ .gov.cn/zhengce/content/202611/content_7085101.htm https://www.gov.cn/gong
+ bao/2024/issue_11726/202411/content_6989774.html https://www.gov.cn/gongba
+ o/2025/issue_12406/202511/content_7048922.html
+URL:https://en.aeiou.now/holidays/cn/2027/
 END:VEVENT
 END:VCALENDAR
