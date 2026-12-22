@@ -3,8 +3,9 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:India
-X-WR-CALDESC:India has 17 public holidays in 2026. India has 17 public holi
- days in 2027. India has 17 public holidays in 2028.
+X-WR-CALDESC:Public holidays in India give 17 days off in 2026. Public holi
+ days in India give 16 days off in 2027. Public holidays in India give 17 d
+ ays off in 2028.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

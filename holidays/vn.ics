@@ -3,8 +3,9 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Vietnam
-X-WR-CALDESC:Vietnam has 9 public holidays in 2026. Vietnam has 9 public ho
- lidays in 2027. Vietnam has 9 public holidays in 2028.
+X-WR-CALDESC:Public holidays in Vietnam give 13 days off in 2026. Public ho
+ lidays in Vietnam give 15 days off in 2027. Public holidays in Vietnam giv
+ e 13 days off in 2028.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

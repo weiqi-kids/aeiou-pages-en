@@ -3,8 +3,9 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:South Korea
-X-WR-CALDESC:South Korea has 18 public holidays in 2026. South Korea has 20
-  public holidays in 2027. South Korea has 15 public holidays in 2028.
+X-WR-CALDESC:Public holidays in South Korea give 22 days off in 2026. Publi
+ c holidays in South Korea give 24 days off in 2027. Public holidays in Sou
+ th Korea give 18 days off in 2028.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
